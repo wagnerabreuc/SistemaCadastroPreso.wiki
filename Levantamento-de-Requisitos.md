@@ -5,4 +5,44 @@
 O sistema deve controlar todos os atendimentos aos internos: médico hospitalar, psicológico, atendimento social, religioso e Jurídico. Este controle ocorre através de um livro de “entradas e saídas”, onde são registradas todas as atividades realizadas fora do sistema prisional.
    O sistema deve controlar também os presos que estudam e trabalham fora da penitenciaria, estes presos são colocados em galerias especificas, oque facilita a sua movimentação e integração.
 
-/ /jtjtjt/ 
+**2- REQUISITOS FUNCIONAIS DO SOFTWARE**
+
+REQUISITOS FUNCIONAIS | DESCRIÇÃO
+----------------------|-----------
+RF 1	              | CADASTRAR INTERNOS
+RF 2	              | EXCLUI INTERNO
+RF 3                  | ALTERA CADASTRO
+RF 4	              | CONSULTA INTERNO
+RF 5	              | GERAR RELATÓRIO DE LOCALIZAÇÃO DE INTERNO
+RF 6	              | SEPARAR INTERNOS POR GALERIA 
+RF 7	              | SEPARAR INTERNOS POR CRIMES
+
+**3- REQUISITOS NÃO FUNCIONAIS DO SOFTWARE**
+
+**3.1 – Requisitos de segurança**
+
+REQUISITOS NÃO FUNCIONAIS | DESCRIÇÃO
+--------------------------|-----------
+RNF 1 / SEG	          | O usuário deve efetuar login no sistema para realizar operações de manutenção, alteração, cadastro, exclusão, atualização e backup.
+RNF 2 / SEG	          | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).
+
+**3.2 – Requisitos de interface**
+
+REQUISITOS NÃO FUNCIONAIS | DESCRIÇÃO
+--------------------------|------------
+RNF 1 / FACE	          | O sistema deve ser de fácil utilização, amigável e autoexplicativo.
+RNF 2 / FACE	          | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).
+
+**3.3 – Requisitos de operacionais**
+
+REQUISITOS NÃO FUNCIONAIS | DESCRIÇÃO
+--------------------------|----------
+RNF 1 / OP	          | O sistema deve rodar na plataforma do Windows 
+RNF 2 / OP	          | O sistema deve ser desenvolvido na linguagem JAVA. 
+
+**3.4 – Requisitos de confiabilidade**
+
+REQUISITOS NÃO FUNCIONAIS | DESCRIÇÃO
+--------------------------|-----------
+RNF 1 / CONF	          | O sistema deve rodar 24 horas por dia, durante 7 dias na semana
+RNF 2 / CONF	          | O sistema deve ser desenvolvido na linguagem JAVA. 

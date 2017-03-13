@@ -1,0 +1,8 @@
+**1-PROJETO DE CADASTRO DE INTERNOS NAS UNIDADES PRISIONAIS**
+
+   O sistema consiste no gerenciamento e localização dos presos na Unidade Prisional. Efetuando as seguintes funções: cadastro, atualização, alteração e baixa no sistema.
+   Após a condenação do preso, é realizado uma triagem onde são dividos de acordo com o crime cometido, ao chegar na penitenciaria é realizado um cadastro, onde são considerados os dados como: dados pessoais, dados dos crimes cometidos e origem do preso, ele recebe também um kit higiene e roupa de cama, e então é conduzido até uma triagem onde aguarda uma vaga disponível dentre as galerias (cela). Após o preso estar instalado, qualquer mudança que ocorrer devera ser atualizada em seu cadastro prisional. Se o preso precisar se movimentar (sair da penitenciaria) para ir ao fórum ou qualquer atividade fora do penitenciaria, é realizada a baixa no sistema, onde é computado apenas como um numero.
+O sistema deve controlar todos os atendimentos aos internos: médico hospitalar, psicológico, atendimento social, religioso e Jurídico. Este controle ocorre através de um livro de “entradas e saídas”, onde são registradas todas as atividades realizadas fora do sistema prisional.
+   O sistema deve controlar também os presos que estudam e trabalham fora da penitenciaria, estes presos são colocados em galerias especificas, oque facilita a sua movimentação e integração.
+
+/ /jtjtjt/ 

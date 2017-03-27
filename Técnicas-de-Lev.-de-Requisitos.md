@@ -1,11 +1,11 @@
 **- Roteiro da entrevista;** <br />
-Quais as principais caracteristicas que o sistema precisa apresentar?
-Oque realmente é relevante no sistema?
-Quais os problemas que o sistema atual apresenta?
-Como são realizadas todas os registros do sistema?
-O sistema gera relatorios ou tabelas? 
-Quais são os momentos que é necessario a utilização do sistema?
-Existe algum momento de "pico" de utilização do sistema?
+Quais as principais características que o sistema precisa apresentar? <br />
+Oque realmente é relevante no sistema? <br />
+Quais os problemas que o sistema atual apresenta? <br />
+Como são realizadas todas os registros do sistema? <br />
+O sistema gera relatórios ou tabelas? <br />
+Quais são os momentos que é necessário a utilização do sistema? <br />
+Existe algum momento de "pico" de utilização do sistema? <br />
 
 **- Gravação da Entrevista;** <br />
 https://www.dropbox.com/sh/s4b3tc3w2ijdspp/AAAxUDBmKV1NEK_EyhJgZCQ9a?dl=0

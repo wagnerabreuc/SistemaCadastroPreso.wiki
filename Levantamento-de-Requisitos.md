@@ -19,17 +19,34 @@ O sistema deve controlar também os presos que estudam, fazem cursos e trabalham
 Os horários de visitas também devem ser controladas pelo sistema, onde cada preso deve ter seu horário de visitas e pessoas que vão visitá-los. Este é um requisito muito importante do sistema, pois erros decorrentes com horários de visitas podem causar rebeliões e fomentar a violência dos presidiários. <br />
 O sistema também emite relatórios de visitas, para facilitar o momento de controle de horário destas visitas. Emite também o relatórios de de celas onde os agentes podem verificar onde os presos estão, quantidade de presos por celas, e assim facilitar o trabalho de manejamento e localização.
 
-**3- Requisitos Funcionais**
+**3- Requisitos de Usuário**
 
-REQUISITOS FUNCIONAIS | DESCRIÇÃO
-----------------------|-----------
-RF 1	              | CADASTRAR INTERNOS
-RF 2	              | EXCLUI INTERNO
-RF 3                  | ALTERA CADASTRO
-RF 4	              | CONSULTA INTERNO
-RF 5	              | GERAR RELATÓRIO DE LOCALIZAÇÃO DE INTERNO
-RF 6	              | SEPARAR INTERNOS POR GALERIA 
-RF 7	              | SEPARAR INTERNOS POR CRIMES
+**Requisitos Funcionais**
+
+Identificador | Descrição
+--------------|-----------
+RF 1	      | CADASTRAR INTERNOS
+RF 2	      | EXCLUI INTERNO
+RF 3          | ALTERA CADASTRO
+RF 4          | CONSULTA INTERNO
+RF 5          | GERAR RELATÓRIO DE LOCALIZAÇÃO DE INTERNO
+RF 6          | SEPARAR INTERNOS POR GALERIA 
+RF 7          | SEPARAR INTERNOS POR CRIMES
+
+
+**Regras de negócio**
+
+Identificador | Descrição | Prioridade | Depende de
+--------------|-----------|------------|-----------
+RN01| O sistema deve permitir que sejam dados descontos nas locações, bem como que sejam ampliados os
+prazos de devolução de itens, em função da política da empresa.
+|Média |
+
+**Requisitos Não Funcionais**
+
+Identificador | Descrição | Prioridade | Escopo | Prioridade | Depende de
+--------------|-----------|------------|--------|------------|-----------
+RNF01 | O sistema deve controlar o acesso às funcionalidades.| Segurança
 
 **3- REQUISITOS NÃO FUNCIONAIS DO SOFTWARE**
 

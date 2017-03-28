@@ -2,11 +2,14 @@
 
 Versão |Responsável |Data |Alteração
 -------|------------|-----|------------
-1.0 | Leonir Reis & Wagner Abreu| 10/03/2017
+1.0 | Leonir Reis & Wagner Abreu| 13/03/2017 |Criação do documento
+2.0 | Leonir Reis & Wagner Abreu| 26/03/2017 |Atualização do mini mundo
 	
-Introdução
+**1. Descrição do Propósito do Sistema**
 
-**1-PROJETO DE GERENCIAMENTO DE INTERNOS NAS UNIDADES PRISIONAIS**
+A Penitenciaria Semi-Aberta de Vila Velha necessita de um sistema para controlar toda a movimentação dos presos internos. Este sistema precisa ser bem formulado, pois é de suma importância zelar para que todo procedimento ocorrido no local esteja altamente controlado para que não haja nenhum estresse nos acontecimentos ao longo do dia-a-dia. Tal sistema precisa controlar o cadastro de presos armazenando os seus dados na sua chegada, controlar a movimentação deste preso para outras lotações ou eventuais saídas do ambiente penitenciário, emitir relatórios para controle de celas e auxiliar também no controle de visitas.
+
+**2-Descrição do Mini mundo**
 
 O sistema consiste no gerenciamento e localização dos presos na Unidade Prisional. Efetuando as seguintes funções: cadastro, atualização, alteração de dados, relatórios, visitas e baixa no sistema. <br />
 Após a condenação do preso, é realizado uma triagem onde são dividos de acordo com o crime cometido, se estudante ou trabalhador, ao chegar na penitenciaria é realizado um cadastro, onde são considerados os dados como: dados pessoais, dados dos crimes cometidos, origem do preso, e são coletadas também fotos para identificação do preso, ele recebe também um kit higiene e roupa de cama, e então é conduzido até uma triagem onde aguarda uma vaga disponível dentre as galerias (cela). <br />
@@ -16,7 +19,7 @@ O sistema deve controlar também os presos que estudam, fazem cursos e trabalham
 Os horários de visitas também devem ser controladas pelo sistema, onde cada preso deve ter seu horário de visitas e pessoas que vão visitá-los. Este é um requisito muito importante do sistema, pois erros decorrentes com horários de visitas podem causar rebeliões e fomentar a violência dos presidiários. <br />
 O sistema também emite relatórios de visitas, para facilitar o momento de controle de horário destas visitas. Emite também o relatórios de de celas onde os agentes podem verificar onde os presos estão, quantidade de presos por celas, e assim facilitar o trabalho de manejamento e localização.
 
-**2- REQUISITOS FUNCIONAIS DO SOFTWARE**
+**3- Requisitos Funcionais**
 
 REQUISITOS FUNCIONAIS | DESCRIÇÃO
 ----------------------|-----------

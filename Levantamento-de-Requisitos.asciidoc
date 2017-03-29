@@ -23,8 +23,8 @@ O sistema também emite relatórios de visitas, para facilitar o momento de cont
 
 **Requisitos Funcionais**
 
-Identificador | Descrição
---------------|-----------
+Identificador | Descrição | Prioridade | Dependente de
+--------------|-----------|------------|-------------
 RF 1	      | CADASTRAR INTERNOS
 RF 2	      | EXCLUI INTERNO
 RF 3          | ALTERA CADASTRO
@@ -43,8 +43,8 @@ RN01| O sistema deve permitir que sejam dados descontos nas locações, bem como
 
 **Requisitos Não Funcionais**
 
-Identificador | Descrição | Prioridade | Escopo | Prioridade | Depende de
---------------|-----------|------------|--------|------------|-----------
+Identificador | Descrição | Prioridade | Escopo | Depende de
+--------------|-----------|------------|--------|-----------
 RNF01 | O sistema deve controlar o acesso às funcionalidades.| Segurança
 RNF 1 / SEG   | O usuário deve efetuar login no sistema para realizar operações de manutenção, alteração, cadastro, exclusão, atualização e backup.
 RNF 2 / SEG   | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).

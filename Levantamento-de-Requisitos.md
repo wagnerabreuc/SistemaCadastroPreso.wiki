@@ -38,8 +38,7 @@ RF 7          | SEPARAR INTERNOS POR CRIMES
 
 Identificador | Descrição | Prioridade | Depende de
 --------------|-----------|------------|-----------
-RN01| O sistema deve permitir que sejam dados descontos nas locações, bem como que sejam ampliados os
-prazos de devolução de itens, em função da política da empresa.
+RN01| O sistema deve permitir que sejam dados descontos nas locações, bem como que sejam ampliados os prazos de devolução de itens, em função da política da empresa.
 |Média |
 
 **Requisitos Não Funcionais**

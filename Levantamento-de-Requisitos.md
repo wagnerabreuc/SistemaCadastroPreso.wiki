@@ -46,33 +46,11 @@ RN01| O sistema deve permitir que sejam dados descontos nas locações, bem como
 Identificador | Descrição | Prioridade | Escopo | Prioridade | Depende de
 --------------|-----------|------------|--------|------------|-----------
 RNF01 | O sistema deve controlar o acesso às funcionalidades.| Segurança
-
-**3- REQUISITOS NÃO FUNCIONAIS DO SOFTWARE**
-
-**3.1 – Requisitos de segurança**
-
-REQUISITOS NÃO FUNCIONAIS | DESCRIÇÃO
---------------------------|-----------
-RNF 1 / SEG	          | O usuário deve efetuar login no sistema para realizar operações de manutenção, alteração, cadastro, exclusão, atualização e backup.
-RNF 2 / SEG	          | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).
-
-**3.2 – Requisitos de interface**
-
-REQUISITOS NÃO FUNCIONAIS | DESCRIÇÃO
---------------------------|------------
-RNF 1 / FACE	          | O sistema deve ser de fácil utilização, amigável e autoexplicativo.
-RNF 2 / FACE	          | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).
-
-**3.3 – Requisitos de operacionais**
-
-REQUISITOS NÃO FUNCIONAIS | DESCRIÇÃO
---------------------------|----------
-RNF 1 / OP	          | O sistema deve rodar na plataforma do Windows 
-RNF 2 / OP	          | O sistema deve ser desenvolvido na linguagem JAVA. 
-
-**3.4 – Requisitos de confiabilidade**
-
-REQUISITOS NÃO FUNCIONAIS | DESCRIÇÃO
---------------------------|-----------
-RNF 1 / CONF	          | O sistema deve rodar 24 horas por dia, durante 7 dias na semana
-RNF 2 / CONF	          | O sistema deve ser desenvolvido na linguagem JAVA. 
+RNF 1 / SEG   | O usuário deve efetuar login no sistema para realizar operações de manutenção, alteração, cadastro, exclusão, atualização e backup.
+RNF 2 / SEG   | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).
+RNF 1 / FACE  | O sistema deve ser de fácil utilização, amigável e autoexplicativo.
+RNF 2 / FACE  | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).
+RNF 1 / OP    | O sistema deve rodar na plataforma do Windows 
+RNF 2 / OP    | O sistema deve ser desenvolvido na linguagem JAVA. 
+RNF 1 / CONF  | O sistema deve rodar 24 horas por dia, durante 7 dias na semana
+RNF 2 / CONF  | O sistema deve ser desenvolvido na linguagem JAVA. 

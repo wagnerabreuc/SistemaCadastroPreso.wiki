@@ -25,7 +25,15 @@ O sistema também emite relatórios de visitas, para facilitar o momento de cont
 
 Identificador | Descrição | Prioridade | Dependente de
 --------------|-----------|------------|-------------
-RF 1	      | CADASTRAR INTERNOS
+O sistema deve permitir o cadastro de dados dos internos | Must 
+O sistema deve permitir a atualização e exclusão de dados dos internos | Must 
+O sistema deve gerar relatórios e permitir sua impressão | Should 
+O sistema deve permitir o cadastro de horários de visitas | Must
+Eu como agente penitenciário devo consultar no sistema os dados dos internos | Must
+O sistema deve permitir a consulta de localização dos internos em suas galerias | Must
+Eu como agente penitenciário devo registrar ocorrencias (crimes e infrações) dos internos | Must
+O sistema deve permitir a inclusão de imagens na ficha dos internos | Could 
+RF 1	      | O sistema deve permitir o cadastro de internos
 RF 2	      | EXCLUI INTERNO
 RF 3          | ALTERA CADASTRO
 RF 4          | CONSULTA INTERNO
@@ -38,13 +46,21 @@ RF 7          | SEPARAR INTERNOS POR CRIMES
 
 Identificador | Descrição | Prioridade | Depende de
 --------------|-----------|------------|-----------
-RN01| O sistema deve permitir que sejam dados descontos nas locações, bem como que sejam ampliados os prazos de devolução de itens, em função da política da empresa.
-|Média |
+O sistema deve manter inativo a ficha do interno que for encaminhado para o hospital ou fórum | Should 
+O sistema deve excluir uma ficha se ela se manter inativa por 90 dias | Should 
+O sistema deve requisitar login para poder acessar as suas funcionalidades | Must
 
 **Requisitos Não Funcionais**
 
 Identificador | Descrição | Prioridade | Escopo | Depende de
 --------------|-----------|------------|--------|-----------
+RN01| O sistema deve ser integrado a servidores onde ficara disponível e integrado a sistemas de outras penitenciárias | Should 
+RN02| O sistema deve ficar on line 24h do dia, todos os dias da semana | Must 
+RN03| O sistema deve ter seu código escrito em JAVA | Must 
+O sistema deve ser utilizado nos navegadores disponiveis (Internet Explorer, Google Chrome e Mozila Firefox) | Must 
+O sistema deve manter um banco de dados, onde são armazenados as fichas criminais dos prisioneiros e demais dados do sistema | Must 
+
+
 RNF01 | O sistema deve controlar o acesso às funcionalidades.| Segurança
 RNF 1 / SEG   | O usuário deve efetuar login no sistema para realizar operações de manutenção, alteração, cadastro, exclusão, atualização e backup.
 RNF 2 / SEG   | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).

@@ -25,41 +25,36 @@ O sistema também emite relatórios de visitas, para facilitar o momento de cont
 
 Identificador | Descrição | Prioridade | Dependente de
 --------------|-----------|------------|-------------
-O sistema deve permitir o cadastro de dados dos internos | Must 
-O sistema deve permitir a atualização e exclusão de dados dos internos | Must 
-O sistema deve gerar relatórios e permitir sua impressão | Should 
-O sistema deve permitir o cadastro de horários de visitas | Must
-Eu como agente penitenciário devo consultar no sistema os dados dos internos | Must
-O sistema deve permitir a consulta de localização dos internos em suas galerias | Must
-Eu como agente penitenciário devo registrar ocorrencias (crimes e infrações) dos internos | Must
-O sistema deve permitir a inclusão de imagens na ficha dos internos | Could 
-RF 1	      | O sistema deve permitir o cadastro de internos
-RF 2	      | EXCLUI INTERNO
-RF 3          | ALTERA CADASTRO
-RF 4          | CONSULTA INTERNO
-RF 5          | GERAR RELATÓRIO DE LOCALIZAÇÃO DE INTERNO
-RF 6          | SEPARAR INTERNOS POR GALERIA 
-RF 7          | SEPARAR INTERNOS POR CRIMES
+RF 1 | O sistema deve permitir o cadastro de dados dos internos | Must 
+RF 2 | O sistema deve permitir a atualização e exclusão de dados dos internos | Must 
+RF 3 | O sistema deve gerar relatórios e permitir sua impressão | Should 
+RF 4 | O sistema deve permitir o cadastro de horários de visitas | Must
+RF 5 | Eu como agente penitenciário devo consultar no sistema os dados dos internos | Must
+RF 6 | O sistema deve permitir a consulta de localização dos internos em suas galerias | Must
+RF 7 | Eu como agente penitenciário devo registrar ocorrências (crimes e infrações) dos internos | Must
+RF 8 | O sistema deve permitir a inclusão de imagens na ficha dos internos | Could 
+RF 9 | O sistema deve permitir o cadastro de internos
 
 
 **Regras de negócio**
 
 Identificador | Descrição | Prioridade | Depende de
 --------------|-----------|------------|-----------
-O sistema deve manter inativo a ficha do interno que for encaminhado para o hospital ou fórum | Should 
-O sistema deve excluir uma ficha se ela se manter inativa por 90 dias | Should 
-O sistema deve requisitar login para poder acessar as suas funcionalidades | Must
+RN 1 | O sistema deve manter inativo a ficha do interno que for encaminhado para o hospital ou fórum | Should 
+RN 2 | O sistema deve excluir uma ficha se ela se manter inativa por 90 dias | Should 
+RN 3 | O sistema deve requisitar login para poder acessar as suas funcionalidades | Must
 
 **Requisitos Não Funcionais**
 
 Identificador | Descrição | Prioridade | Escopo | Depende de
 --------------|-----------|------------|--------|-----------
-RN01| O sistema deve ser integrado a servidores onde ficara disponível e integrado a sistemas de outras penitenciárias | Should 
-RN02| O sistema deve ficar on line 24h do dia, todos os dias da semana | Must 
-RN03| O sistema deve ter seu código escrito em JAVA | Must 
-O sistema deve ser utilizado nos navegadores disponiveis (Internet Explorer, Google Chrome e Mozila Firefox) | Must 
-O sistema deve manter um banco de dados, onde são armazenados as fichas criminais dos prisioneiros e demais dados do sistema | Must 
-
+RNF 1 | O sistema deve ser integrado a servidores onde ficara disponível e integrado a sistemas de outras penitenciárias | Should 
+RNF 2 | O sistema deve ficar on line 24h do dia, todos os dias da semana | Must 
+RNF 3 | O sistema deve ter seu código escrito em JAVA | Must 
+RNF 4 | O sistema deve ser utilizado nos navegadores disponÍveis (Internet Explorer, Google Chrome e Mozila Firefox) | Must 
+RNF 5 | O sistema deve manter um banco de dados, onde são armazenados as fichas criminais dos prisioneiros e demais dados do sistema | Must 
+RNF 6 | O sistema deve rodar na plataforma do Windows 
+RNF 7 | Cada usuário deve ter e utilizar seu próprio login de permissão do sistema
 
 RNF01 | O sistema deve controlar o acesso às funcionalidades.| Segurança
 RNF 1 / SEG   | O usuário deve efetuar login no sistema para realizar operações de manutenção, alteração, cadastro, exclusão, atualização e backup.

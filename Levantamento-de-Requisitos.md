@@ -24,8 +24,8 @@ O sistema também emite relatórios de visitas, para facilitar o momento de cont
 
 **Requisitos Funcionais**
 
-Identificador | Descrição | Prioridade | Dependente de
---------------|-----------|------------|-------------
+Ident.| Descrição | Prioridade | Dependente de
+------|-----------|------------|-------------
 RF 1 | O sistema deve permitir o cadastro de dados dos internos | Must | RN 3
 RF 2 | O sistema deve permitir a atualização e exclusão de dados dos internos | Must | RF 1, RN 3
 RF 3 | O sistema deve gerar relatórios e permitir sua impressão | Should 
@@ -38,16 +38,16 @@ RF 8 | O sistema deve permitir a inclusão de imagens na ficha dos internos | Co
 
 **Regras de negócio**
 
-Identificador | Descrição | Prioridade | Depende de
---------------|-----------|------------|-----------
+Ident.| Descrição | Prioridade | Depende de
+------|-----------|------------|-----------
 RN 1 | O sistema deve manter inativo a ficha do interno que for encaminhado para o hospital ou fórum | Should |  RF 1, RN 3
 RN 2 | O sistema deve excluir uma ficha se ela se manter inativa por 90 dias | Should |  RF 1, RN 3
 RN 3 | O sistema deve requisitar login para poder acessar as suas funcionalidades | Must | RNF 2 | RNF 6
 
 **Requisitos Não Funcionais**
 
-Identificador | Descrição | Prioridade | Escopo | 
---------------|-----------|------------|--------|
+Ident.| Descrição | Prioridade | Escopo | 
+------|-----------|------------|--------|
 RNF 1 | O sistema deve ser integrado a servidores onde ficara disponível e integrado a sistemas de outras penitenciárias | Should | Eficiência 
 RNF 2 | O sistema deve ficar on line 24h do dia, todos os dias da semana | Must | Usabilidade 
 RNF 3 | O sistema deve ter seu código escrito em JAVA | Must | Manutenabilidade 

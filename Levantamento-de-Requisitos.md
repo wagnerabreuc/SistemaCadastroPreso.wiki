@@ -4,6 +4,7 @@ Versão |Responsável |Data |Alteração
 -------|------------|-----|------------
 1.0 | Leonir Reis & Wagner Abreu| 13/03/2017 |Criação do documento
 2.0 | Leonir Reis & Wagner Abreu| 26/03/2017 |Atualização do mini mundo
+3.0 | Leonir Reis | 30/03/2017 |Atualização dos requisitos
 	
 **1. Descrição do Propósito do Sistema**
 
@@ -25,43 +26,32 @@ O sistema também emite relatórios de visitas, para facilitar o momento de cont
 
 Identificador | Descrição | Prioridade | Dependente de
 --------------|-----------|------------|-------------
-RF 1 | O sistema deve permitir o cadastro de dados dos internos | Must 
-RF 2 | O sistema deve permitir a atualização e exclusão de dados dos internos | Must 
+RF 1 | O sistema deve permitir o cadastro de dados dos internos | Must | RN 3
+RF 2 | O sistema deve permitir a atualização e exclusão de dados dos internos | Must | RF 1, RN 3
 RF 3 | O sistema deve gerar relatórios e permitir sua impressão | Should 
-RF 4 | O sistema deve permitir o cadastro de horários de visitas | Must
-RF 5 | Eu como agente penitenciário devo consultar no sistema os dados dos internos | Must
-RF 6 | O sistema deve permitir a consulta de localização dos internos em suas galerias | Must
-RF 7 | Eu como agente penitenciário devo registrar ocorrências (crimes e infrações) dos internos | Must
-RF 8 | O sistema deve permitir a inclusão de imagens na ficha dos internos | Could 
-RF 9 | O sistema deve permitir o cadastro de internos
+RF 4 | O sistema deve permitir o cadastro de horários de visitas | Must | RN 3
+RF 5 | Eu como agente penitenciário devo consultar no sistema os dados dos internos | Must | RF 1
+RF 6 | O sistema deve permitir a consulta de localização dos internos em suas galerias | Must | RF 1, RN 3
+RF 7 | Eu como agente penitenciário devo registrar ocorrências (crimes e infrações) dos internos | Must | RF 1, RN 3
+RF 8 | O sistema deve permitir a inclusão de imagens na ficha dos internos | Could |  RF 1, RN 3
 
 
 **Regras de negócio**
 
 Identificador | Descrição | Prioridade | Depende de
 --------------|-----------|------------|-----------
-RN 1 | O sistema deve manter inativo a ficha do interno que for encaminhado para o hospital ou fórum | Should 
-RN 2 | O sistema deve excluir uma ficha se ela se manter inativa por 90 dias | Should 
-RN 3 | O sistema deve requisitar login para poder acessar as suas funcionalidades | Must
+RN 1 | O sistema deve manter inativo a ficha do interno que for encaminhado para o hospital ou fórum | Should |  RF 1, RN 3
+RN 2 | O sistema deve excluir uma ficha se ela se manter inativa por 90 dias | Should |  RF 1, RN 3
+RN 3 | O sistema deve requisitar login para poder acessar as suas funcionalidades | Must | RNF 2 | RNF 6
 
 **Requisitos Não Funcionais**
 
-Identificador | Descrição | Prioridade | Escopo | Depende de
---------------|-----------|------------|--------|-----------
-RNF 1 | O sistema deve ser integrado a servidores onde ficara disponível e integrado a sistemas de outras penitenciárias | Should 
-RNF 2 | O sistema deve ficar on line 24h do dia, todos os dias da semana | Must 
-RNF 3 | O sistema deve ter seu código escrito em JAVA | Must 
-RNF 4 | O sistema deve ser utilizado nos navegadores disponÍveis (Internet Explorer, Google Chrome e Mozila Firefox) | Must 
-RNF 5 | O sistema deve manter um banco de dados, onde são armazenados as fichas criminais dos prisioneiros e demais dados do sistema | Must 
-RNF 6 | O sistema deve rodar na plataforma do Windows 
-RNF 7 | Cada usuário deve ter e utilizar seu próprio login de permissão do sistema
-
-RNF01 | O sistema deve controlar o acesso às funcionalidades.| Segurança
-RNF 1 / SEG   | O usuário deve efetuar login no sistema para realizar operações de manutenção, alteração, cadastro, exclusão, atualização e backup.
-RNF 2 / SEG   | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).
-RNF 1 / FACE  | O sistema deve ser de fácil utilização, amigável e autoexplicativo.
-RNF 2 / FACE  | Cada usuário deve ter um tipo de permissão de acesso (consulta e manutenção).
-RNF 1 / OP    | O sistema deve rodar na plataforma do Windows 
-RNF 2 / OP    | O sistema deve ser desenvolvido na linguagem JAVA. 
-RNF 1 / CONF  | O sistema deve rodar 24 horas por dia, durante 7 dias na semana
-RNF 2 / CONF  | O sistema deve ser desenvolvido na linguagem JAVA. 
+Identificador | Descrição | Prioridade | Escopo | 
+--------------|-----------|------------|--------|
+RNF 1 | O sistema deve ser integrado a servidores onde ficara disponível e integrado a sistemas de outras penitenciárias | Should | Eficiência 
+RNF 2 | O sistema deve ficar on line 24h do dia, todos os dias da semana | Must | Usabilidade 
+RNF 3 | O sistema deve ter seu código escrito em JAVA | Must | Manutenabilidade 
+RNF 4 | O sistema deve ser utilizado nos navegadores disponíveis (Internet Explorer, Google Chrome e Mozila Firefox) | Must | Usabilidade 
+RNF 5 | O sistema deve manter um banco de dados, onde são armazenados as fichas criminais dos prisioneiros e demais dados do sistema | Must | Usabilidade 
+RNF 6 | O sistema deve rodar na plataforma do Windows | Must | Usabilidade 
+RNF 7 | Cada usuário deve ter e utilizar seu próprio login de permissão do sistema | Must  | Funcionalidade 
